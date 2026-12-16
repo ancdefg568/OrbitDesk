@@ -1,0 +1,32 @@
+dialog.rasterViewer{width:96vw;max-width:none;height:94vh;max-height:none;overflow:hidden;background:#0c1522}
+.rasterViewer[open]{display:flex;flex-direction:column}
+.rvHead,.rvTools,.rvTools label,#rvList button{display:flex;align-items:center;gap:8px}
+.rvHead{padding:10px 16px;border-bottom:1px solid var(--border)}
+.rvHead b{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.rvBody{flex:1;min-height:0;display:grid;grid-template-columns:minmax(0,1fr) 320px}
+.imageOnly .rvBody{grid-template-columns:100%;grid-template-rows:100%}
+.rvBody section,.rvSide{min-height:0;min-width:0;display:flex;flex-direction:column}
+.rvTools{padding:9px;flex-wrap:wrap;gap:5px}
+.rvTools button,#rvClasses button,.rvTools select{background:#17283b;padding:6px 10px;border-radius:6px;border:1px solid #2b4056;width:auto;font-size:13px}
+.rvTools label{margin-left:6px;font-size:13px;gap:3px}
+.rvTools input{width:auto;accent-color:var(--accent)}
+#rvZoom{text-align:center;min-width:52px;font-variant-numeric:tabular-nums}
+#rvStage{position:relative;flex:1;min-height:0;background:#030910;overflow:hidden}
+#rvStage canvas{position:absolute;inset:0;width:100%;height:100%;cursor:grab;touch-action:none}
+#rvStage canvas:active{cursor:grabbing}
+#rvMessage{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);background:#101a29e8;padding:12px;border-radius:8px;pointer-events:none}
+#rvMessage:empty{display:none}
+.rvHint,#rvSummary{font-size:12px;color:#a4b7cc;padding:8px 12px}
+.rvSide{gap:10px;padding:14px;border-left:1px solid var(--border);background:var(--panel)}
+#rvSummary{padding:0}
+#rvClasses{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(84px,100%),1fr));gap:6px;overflow-y:auto;overflow-x:hidden;scrollbar-gutter:stable;max-height:30%;align-content:start}
+#rvClasses button{min-width:0;padding:6px 2px;white-space:normal;overflow-wrap:anywhere;transition:background-color .15s,box-shadow .15s}
+/* Keep the bottom row inside the scroll area throughout a press. */
+#rvClasses button:active{transform:none;background:#31506d}
+#rvList{overflow-y:auto;flex:1;min-height:0}
+#rvList button{width:100%;padding:9px 8px;border-bottom:1px solid #213046;font-size:13px;font-variant-numeric:tabular-nums}
+#rvList i{height:10px;width:10px;border-radius:3px}
+#rvList .chosen,#rvClasses .chosen,.rvTools button:hover,#rvList button:hover{background:#25415a;box-shadow:inset 0 0 0 1px #72a9cd}
+.rvOpen{position:absolute;right:8px;bottom:8px;color:white;background:#0a1529dc;border-radius:5px;padding:4px 8px;font-size:12px}
+.shot .pic{position:relative}
+@media(max-width:850px){.rvBody{grid-template-columns:100%;grid-template-rows:58% 42%}.rvSide{gap:5px;padding:8px}.rvSide>b{display:none}.rvTools{padding:4px}.rvHint{padding:3px 8px}}

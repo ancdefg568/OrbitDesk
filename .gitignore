@@ -1,0 +1,50 @@
+# Local runtime, model weights and generated outputs
+/envs/
+/node_modules/
+/results/
+/vision/vendor/
+/vision/ort/
+/vision/config/
+/vision/weights/
+*.pt
+*.pth
+*.onnx
+*.zip
+*.tmp
+*.log
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.idea/
+.vscode/
+
+# Local databases, credentials, sessions and tool workspaces
+/data/*
+!/data/.gitkeep
+/agent/data/
+*.sqlite*
+*.db
+.env*
+*.key
+*.pem
+credentials.json
+
+# Publish dataset preparation scripts only
+/datasets/*
+!/datasets/*.py
+!/datasets/*.js
+!/datasets/requirements.txt
+!/datasets/SH2025_cache/
+/datasets/SH2025_cache/*
+!/datasets/SH2025_cache/*.py
+
+# Include the embedded nanobot Python runtime and its notices
+/nanobot-main/*
+!/nanobot-main/nanobot/
+/nanobot-main/nanobot/web/dist/
+!/nanobot-main/LICENSE
+!/nanobot-main/THIRD_PARTY_NOTICES.md
+!/nanobot-main/README.md
+!/nanobot-main/pyproject.toml
+!/nanobot-main/hatch_build.py

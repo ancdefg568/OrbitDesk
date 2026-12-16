@@ -1,0 +1,6 @@
+numpy
+Pillow
+pyproj
+tifffile==2025.6.11
+imagecodecs
+rasterio
